@@ -4,7 +4,11 @@
 
 
 def main():
-    raise NotImplementedError
+    name = input()
+    print(name)
+    age = int(input())
+    print(age)
+    print(name)
 
 
 if __name__ == "__main__":

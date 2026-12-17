@@ -4,7 +4,8 @@
 
 
 def main():
-    raise NotImplementedError
+    print("catdog")
+    print("cat dog")
 
 
 if __name__ == "__main__":

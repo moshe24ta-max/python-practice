@@ -4,8 +4,10 @@
 
 
 def main():
-    raise NotImplementedError
-
+    sity=input()
+    country=input()
+    print(sity)
+    print(country)
 
 if __name__ == "__main__":
     main()

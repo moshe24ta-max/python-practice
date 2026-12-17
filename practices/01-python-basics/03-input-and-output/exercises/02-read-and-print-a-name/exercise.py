@@ -4,7 +4,8 @@
 
 
 def main():
-    raise NotImplementedError
+    name = input()
+    print("Hello, " + name)
 
 
 if __name__ == "__main__":

@@ -4,8 +4,7 @@
 
 
 def main():
-    raise NotImplementedError
-
+    print("red", "blue")
 
 if __name__ == "__main__":
     main()
