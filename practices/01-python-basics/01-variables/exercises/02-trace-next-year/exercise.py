@@ -11,10 +11,8 @@ def main():
     # STUDENT CODE — START
     # Write the trace for age 17 here.
     age = 17
-    print("age =", age)
     next_age = age + 1
-    print("next_age =", next_age)
-    print("print =", next_age)
+    print(next_age)
     # STUDENT CODE — END
 
 

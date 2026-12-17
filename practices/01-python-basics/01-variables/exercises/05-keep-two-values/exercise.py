@@ -6,7 +6,7 @@
 def main():
     name = input()
     print(name)
-    age = int(input())
+    age = input()
     print(age)
     print(name)
 

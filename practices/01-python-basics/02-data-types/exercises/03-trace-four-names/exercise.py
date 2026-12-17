@@ -5,13 +5,13 @@
 
 def main():
     whole = 17
-    print("whole =", whole)
     price = 3.5
-    print("price =", price)
     name = "Ada"
-    print("name =", name)
     ready = True
-    print("ready =", ready)
+    print(whole)
+    print(price)
+    print(name)
+    print(ready)
 
 if __name__ == "__main__":
     main()

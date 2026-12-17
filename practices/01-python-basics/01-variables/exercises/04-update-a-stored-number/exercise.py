@@ -5,7 +5,8 @@
 
 def main():
     score = int(input())
-    print(score + 5)
+    score = score + 5
+    print(score)
 
 
 if __name__ == "__main__":
