@@ -4,8 +4,8 @@
 
 
 def main():
-    raise NotImplementedError
-
+    decimal = float(input())
+    print(decimal + 1)
 
 if __name__ == "__main__":
     main()

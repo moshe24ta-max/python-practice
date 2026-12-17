@@ -4,7 +4,8 @@
 
 
 def main():
-    raise NotImplementedError
+    price = float(input())
+    print(price)
 
 
 if __name__ == "__main__":

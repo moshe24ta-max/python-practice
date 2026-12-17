@@ -4,8 +4,9 @@
 
 
 def main():
-    raise NotImplementedError
-
+    print("83")
+    print("2.5")
+    print("2")
 
 if __name__ == "__main__":
     main()

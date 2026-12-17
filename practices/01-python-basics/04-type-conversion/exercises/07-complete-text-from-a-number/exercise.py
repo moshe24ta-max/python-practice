@@ -5,7 +5,7 @@
 
 def main():
     count = int(input())
-    raise NotImplementedError
+    print("count is", count)
 
 
 if __name__ == "__main__":
