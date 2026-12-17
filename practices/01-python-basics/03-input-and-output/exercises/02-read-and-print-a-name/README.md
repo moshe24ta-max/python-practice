@@ -59,6 +59,7 @@ Hello, Noa
 - Call input() with no message inside the parentheses.
 - Do not convert the name to a number.
 - Do not import a library.
+- Do not join the text with +. Use one print with two values.
 
 ## Edge cases
 
@@ -80,7 +81,7 @@ Hello, Noa
 ## Hints
 
 - input() gives you a string.
-- You can join two strings with +.
+- Print `Hello,` and the name in one print. The comma between those two values adds one space.
 
 ## Starter
 
@@ -97,7 +98,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/02-read-and-print-a-name
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/02-read-and-print-a-name
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

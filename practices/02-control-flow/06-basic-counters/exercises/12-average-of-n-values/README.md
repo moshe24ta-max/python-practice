@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print one number with two digits after the decimal point.
+Print one number with two digits after the decimal point. Use `print(f"{average:.2f}")`.
 
 Print only the result. Do not return it.
 
@@ -105,7 +105,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/06-basic-counters/exercises/12-average-of-n-values
+python -m pytest practices/02-control-flow/06-basic-counters/exercises/12-average-of-n-values
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print two lines. Line 1 is the number of whole groups. Line 2 is the leftover.
+Print two lines, `groups` and `leftover`. Use one `print` for the name and the value. The comma between them adds one space. Do not join them with `+`.
 
 Print only the result. Do not return it.
 
@@ -39,8 +39,8 @@ Input:
 Output:
 
 ```text
-3
-2
+groups 3
+leftover 2
 ```
 ### Example 2
 
@@ -54,8 +54,8 @@ Input:
 Output:
 
 ```text
-0
-0
+groups 0
+leftover 0
 ```
 
 ## Restrictions
@@ -98,7 +98,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/06-integer-division/exercises/09-complete-groups
+python -m pytest practices/01-python-basics/06-integer-division/exercises/09-complete-groups
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

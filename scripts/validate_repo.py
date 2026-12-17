@@ -33,20 +33,22 @@ Hello, Ada
 18
 24
 120
-1 6 40
+hours 1
+minutes 6
+seconds 40
 32
 5.00
-4
-0
-3
+tens 4
+fives 0
+ones 3
 """
 SUBJECT_EXAMPLE_OUTPUT = {
     "01-variables/examples.py": "18\n10\n15\n",
-    "02-data-types/examples.py": "17\n3.5\nAda\nTrue\n",
+    "02-data-types/examples.py": "int\n4\nfloat\n1.5\nstr\nBo\nbool\nFalse\n",
     "03-input-and-output/examples.py": "Hello, Python\nHello, Ada\nred blue\n",
     "04-type-conversion/examples.py": "11\n2.5\n83\n",
     "05-arithmetic/examples.py": "24\n120\n32\n5.00\n14\n20\n",
-    "06-integer-division/examples.py": "1 6 40\n4\n0\n3\n8\n3\n",
+    "06-integer-division/examples.py": "hours 1\nminutes 6\nseconds 40\ntens 4\nfives 0\nones 3\n8\n3\n",
 }
 CONTROL_FLOW_EXAMPLE_OUTPUT = {
     "01-comparisons/examples.py": "True\nFalse\nTrue\nFalse\nTrue\nFalse\n",
@@ -55,6 +57,9 @@ CONTROL_FLOW_EXAMPLE_OUTPUT = {
     "04-while-loops/examples.py": "1\n2\n3\n",
     "05-nested-loops/examples.py": "***\n***\n",
     "06-basic-counters/examples.py": "6\n-1\n",
+}
+FUNCTIONS_EXAMPLE_OUTPUT = {
+    "defining-functions/examples.py": "Tea\nCup\nTea\nCup\n",
 }
 ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
@@ -419,6 +424,16 @@ def check_examples():
         )
         if result.returncode != 0 or result.stdout != expected:
             errors += fail(f"control flow {relative} output changed")
+    functions = ROOT / "practices/03-functions"
+    for relative, expected in FUNCTIONS_EXAMPLE_OUTPUT.items():
+        result = subprocess.run(
+            [sys.executable, str(functions / relative)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0 or result.stdout != expected:
+            errors += fail(f"functions {relative} output changed")
     return errors
 
 

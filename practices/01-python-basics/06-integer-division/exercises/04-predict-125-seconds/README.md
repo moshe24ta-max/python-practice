@@ -11,7 +11,7 @@
 
 ## Task
 
-Read this program. The numbers are not the 4000 second example. Predict the printed line.
+Read this program. The numbers are not the 4000 second example. Predict the printed lines.
 
 ```python
 seconds = 125
@@ -19,7 +19,9 @@ hours = seconds // 3600
 left = seconds % 3600
 minutes = left // 60
 rest = left % 60
-print(hours, minutes, rest)
+print("hours", hours)
+print("minutes", minutes)
+print("seconds", rest)
 ```
 
 ## Input
@@ -30,7 +32,7 @@ Do not call `input()`.
 
 ## Output
 
-Print one line of three integers separated by one space.
+Print the three lines the program prints.
 
 Print only the result. Do not return it.
 
@@ -77,7 +79,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/06-integer-division/exercises/04-predict-125-seconds
+python -m pytest practices/01-python-basics/06-integer-division/exercises/04-predict-125-seconds
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

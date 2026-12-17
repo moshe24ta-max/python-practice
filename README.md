@@ -2,7 +2,7 @@
 
 Practice for two paths: algorithmic exam preparation, and professional Python development. Each subject is a small unit. A teacher can teach one subject in a session, several subjects in one session, or one subject across sessions.
 
-Python Basics and Control Flow are the published modules. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Later subjects are planned and are not written yet.
+Python Basics, Control Flow, and Defining Functions are published. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Defining Functions names a block of steps and calls it. The other Functions subjects, and the later modules, are planned and are not written yet.
 
 ## Contents
 
@@ -16,14 +16,16 @@ Python Basics and Control Flow are the published modules. Python Basics keeps th
 | [Glossary](curriculum/glossary.md) | English and Hebrew terms |
 | [Python Basics](practices/01-python-basics/README.md) | The first published subjects |
 | [Control Flow](practices/02-control-flow/README.md) | Comparisons, conditions, and loops |
+| [Functions](practices/03-functions/README.md) | Defining Functions is published. The next subjects stay planned. |
 | [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
 | [Notebook](labs/README.md) | Google Colab |
+| [Dev container](.devcontainer/README.md) | Python 3.12 inside VS Code or Codespaces |
 
 ## Who it is for
 
-Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists. Control Flow adds comparisons, conditions, and loops. It still does not use lists.
+Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists. Control Flow adds comparisons, conditions, and loops. It still does not use lists. Defining Functions names a block of steps and calls it. The function prints. It does not return a value, and it does not take a value in the call.
 
 ## How a practice works
 
@@ -49,27 +51,39 @@ python -m pip install -r requirements.txt
 
 Windows commands, Git, and GitHub steps are in [Getting started](docs/getting-started.md).
 
+Visual Studio Code and GitHub Codespaces can open the [dev container](.devcontainer/README.md). It provides Python 3.12 and pytest. You do not install Python on your computer.
+
 ## Run the tests
+
+Run these commands from the repository root after you activate `.venv`. On Windows PowerShell and Command Prompt, use `python -m pytest`.
 
 One exercise:
 
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
 ```
 
 All published Python Basics tests:
 
 ```bash
-pytest practices/01-python-basics challenges/27-combined-greeting-and-age challenges/28-combined-cost-and-change
+python -m pytest practices/01-python-basics challenges/27-combined-greeting-and-age challenges/28-combined-cost-and-change
 ```
 
 Control Flow, after Python Basics:
 
 ```bash
-pytest practices/02-control-flow
+python -m pytest practices/02-control-flow
+```
+
+Defining Functions, after Control Flow:
+
+```bash
+python -m pytest practices/03-functions challenges/35-call-the-right-message
 ```
 
 A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
+
+[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) also names the check, shows a short hint, and names what to review. The other exercises keep the shorter message.
 
 ## GitHub Actions
 
@@ -100,6 +114,7 @@ practices/      Subjects and their exercises
 paths/          Exam, professional, and expert order
 curriculum/     Metadata, glossary, templates
 docs/           Getting started
+.devcontainer/  Python environment for VS Code and Codespaces
 challenges/     Combined tasks
 exams/          Mock exams, not written yet
 labs/           Old Colab entry

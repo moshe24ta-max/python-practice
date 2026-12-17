@@ -11,7 +11,7 @@
 
 ## Task
 
-Read one score. The score is a whole number. Add 5 and store the result back in `score`. Print `score`.
+Read one score. The score is a whole number. Store it in `score`. Add 5 and store the result back in `score`. Print `score`. The check reads both stored values.
 
 ## Input
 
@@ -93,7 +93,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/01-variables/exercises/04-update-a-stored-number
+python -m pytest practices/01-python-basics/01-variables/exercises/04-update-a-stored-number
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

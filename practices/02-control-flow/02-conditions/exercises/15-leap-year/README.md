@@ -67,7 +67,6 @@ No
 - Do not use a list.
 - Do not add a library.
 - Use `%`.
-- Do not use a library.
 - Do not use a loop.
 
 ## Edge cases
@@ -107,7 +106,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/02-conditions/exercises/15-leap-year
+python -m pytest practices/02-control-flow/02-conditions/exercises/15-leap-year
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

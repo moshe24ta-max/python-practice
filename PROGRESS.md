@@ -2,6 +2,8 @@
 
 Mark a box when the test for that exercise passes on your computer. Follow the study order on the [Python Basics page](practices/01-python-basics/README.md).
 
+A checked box means that test passed. Mastery also includes explaining the steps to your instructor.
+
 ## Python Basics
 
 The subject pages explain the ideas. The original 28 activities are still here. The new ids fill gaps in those subjects.
@@ -193,9 +195,48 @@ Study guide, notebook, homework, and assessment: [Python Basics](practices/01-py
 
 Study guide and notebook: [Control Flow](practices/02-control-flow/README.md).
 
+## Functions
+
+### Write code
+
+- [ ] py.m03.def.e01 Print a Welcome
+- [ ] py.m03.def.e02 Call a Function Twice
+- [ ] py.m03.def.e03 Two Functions in Order
+- [ ] py.m03.def.e04 Read Inside the Function
+- [ ] py.m03.def.e05 One Function Calls Another
+- [ ] py.m03.def.e06 Repeat a Block
+
+### Predict the output
+
+- [ ] py.m03.def.p01 Predict Two Calls
+
+### Trace table
+
+- [ ] py.m03.def.t01 Trace the Calls
+
+### Find and fix a bug
+
+- [ ] py.m03.def.d01 Fix the Indented Line
+
+### Complete the code
+
+- [ ] py.m03.def.c01 Add the Call
+
+### Explain the algorithm
+
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
+
+- [ ] py.m03.def.w01 Explain Define and Call
+
+### Combined challenge
+
+- [ ] py.m03.def.m01 Call the Right Message
+
+Study guide and notebook: [Functions](practices/03-functions/README.md).
+
 ## Not published yet
 
-Modules 03 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
+The rest of Functions, modules 04 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
 
 Four original PDF tasks for Python Basics stay planned: `src.logic.01`, `src.logic.02`, `src.logic.03`, and `src.logic.04`. Their original problem text is not stored in this repository.
 
@@ -209,6 +250,6 @@ Checked while the Python Basics starters are unfinished:
 - Explanation files still contain the placeholder.
 - Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
 - The working examples and the notebook demonstration cells are checked by the same workflow.
-- `pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
+- `python -m pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
 - Temporary reference programs are not stored in this repository.
 - No Python Basics task is an official exam.

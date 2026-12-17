@@ -21,10 +21,10 @@ tens = change // 10
 left = change % 10
 fives = left // 5
 ones = left % 5
-print(change)
-print(tens)
-print(fives)
-print(ones)
+print("change", change)
+print("tens", tens)
+print("fives", fives)
+print("ones", ones)
 ```
 
 ## Input
@@ -35,7 +35,7 @@ Do not call `input()`.
 
 ## Output
 
-Print four lines: the change, the coins of 10, the coins of 5, and the coins of 1.
+Print the four lines the program prints: `change`, `tens`, `fives`, and `ones`.
 
 Print only the result. Do not return it.
 
@@ -82,7 +82,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/06-integer-division/exercises/05-predict-change
+python -m pytest practices/01-python-basics/06-integer-division/exercises/05-predict-change
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.
